@@ -215,7 +215,7 @@ function HomePage() {
             <h2>Контакты</h2>
             <p>г. Бишкек, улица Малабая Джунусалиева, 177/1</p>
             <p>Телефон: <a href="tel:+996508141312">+996 508 141 312</a></p>
-            <p>Email: <a href="mailto:intellect.school.bishkek@gmail.com">intellect.school.bishkek@gmail.com</a></p>
+            <p>Email: <a href="mailto:school125@gmail.com">school125@gmail.com</a></p>
             <p>Время работы: ПН–ПТ: 8:00 – 17:00</p>
           </div>
 
